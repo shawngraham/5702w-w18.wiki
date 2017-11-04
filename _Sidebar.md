@@ -1,4 +1,4 @@
 [[Home]]
 * [[Schedule]]
 * [[Readings]]
-* * [[Tools]]
+ * [[Tools]]
