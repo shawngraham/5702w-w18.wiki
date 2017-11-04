@@ -1,9 +1,9 @@
 Welcome to the 5702w-w18 wiki!
 
-[Readings]
+[Readings](readings)
 
-[Schedule]
+[Schedule](schedule)
 
-[Core Concepts]
+[[Core Concepts]]
 
 [Ideas]
