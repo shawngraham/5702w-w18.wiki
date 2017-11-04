@@ -1,1 +1,1 @@
-HIST5702W Winter 2018 @ [Carleton History](http://carleton.ca/history)
+HIST5702W Winter 2018 @ [Carleton History](http://carleton.ca/history) with [Shawn Graham](http://shawngraham.github.io)
