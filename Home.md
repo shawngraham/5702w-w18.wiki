@@ -1,5 +1,12 @@
 Welcome to the 5702w-w18 wiki! Course splash website is [here](https://shawngraham.github.io/5702w-w18/)
 
+This course is divided into four broad modules or themes. The activities, readings, and discussions across these modules will enable you to build a guerilla digital history toolkit. You will build this toolkit as you put in train your own act of guerilla digital history.
+
+1. the landscapes of Dighist
+2. digital forensics
+3. rolling infrastructure
+4. places and spaces
+
 [[Core Concepts]]
 
 [[Readings]]
