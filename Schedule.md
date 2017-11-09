@@ -25,6 +25,7 @@ Things to do on certain days.
     - [Intro to Google Maps and Google Earth](http://programminghistorian.org/lessons/googlemaps-googleearth)
 
 5. February 8
+    - [Up and Running with Omeka.net](https://programminghistorian.org/lessons/up-and-running-with-omeka)
     - LibraryBox; PirateBox
 
 ---
