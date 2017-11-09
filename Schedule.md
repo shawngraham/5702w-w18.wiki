@@ -4,57 +4,57 @@ Things to do on certain days.
 
 1. January 11
 
-- Introduction to Markdown 
-- Sustainable Authorship in Plain Text using Pandoc and Markdown
-- Setting up your digital HQ with Jekyll Now
+    - Introduction to Markdown 
+    - Sustainable Authorship in Plain Text using Pandoc and Markdown
+    - Setting up your digital HQ with Jekyll Now
 
 2. January 18 
 
-- Automated Downloading with Wget
-- [Applied Archival Downloading with Wget](https://programminghistorian.org/lessons/applied-archival-downloading-with-wget)
-- Datamining the Internet Archive
+    - Automated Downloading with Wget
+    - [Applied Archival Downloading with Wget](https://programminghistorian.org/lessons/applied-archival-downloading-with-wget)
+    - Datamining the Internet Archive
 
 3. January 25
 
-- [Understanding Regular Expressions](http://programminghistorian.org/lessons/understanding-regular-expressions)
-- [Cleaning Data with OpenRefine](http://programminghistorian.org/lessons/cleaning-data-with-openrefine)
+    - [Understanding Regular Expressions](http://programminghistorian.org/lessons/understanding-regular-expressions)
+    - [Cleaning Data with OpenRefine](http://programminghistorian.org/lessons/cleaning-data-with-openrefine)
 
 4. Feb 1
 
-- [Web Mapping with Python and Leaflet](https://programminghistorian.org/lessons/mapping-with-python-leaflet)
-- [Intro to Google Maps and Google Earth](http://programminghistorian.org/lessons/googlemaps-googleearth)
+    - [Web Mapping with Python and Leaflet](https://programminghistorian.org/lessons/mapping-with-python-leaflet)
+    - [Intro to Google Maps and Google Earth](http://programminghistorian.org/lessons/googlemaps-googleearth)
 
 5. February 8
-- LibraryBox; PirateBox
+    - LibraryBox; PirateBox
 
 ---
 
 ## Module 2: Digital Materiality
 
 6. February 15
-- Workshop on physical digital media and how to recover data
+    - Workshop on physical digital media and how to recover data
 
 7. March 1
-- Glitching Images
-- [Fixing Sound with Audacity](https://programminghistorian.org/lessons/editing-audio-with-audacity)
+    - Glitching Images
+    - [Fixing Sound with Audacity](https://programminghistorian.org/lessons/editing-audio-with-audacity)
 
 ---
 
 ## Module 3: Places and Spaces
 
 8. March 8
-- Projection Mapping
+    - 3d Photogrammetry
+    - Augmented Reality
 
 9. March 15
-- 3d Photogrammetry
-- Augmented Reality
+    - Projection Mapping
 
 10. March 22
-- Jam
+    - Jam
 
 11. March 29
-- Jam
+    - Jam
 
 12. April 5
-- Your Projects
+    - Your Projects
 
