@@ -2,6 +2,8 @@ Each session will be a mixture of you reporting on tutorials you've done and me 
 
 ## Module 1 Basic Digital History Skills. No tears, no excuses
 
+These are basic things that you **need** to know how to do, if you're going to be an effective historian in 2017. Them's fighting words, I know. Tough.
+
 1. January 11
 
     - Introduction to Markdown 
