@@ -6,11 +6,13 @@ These are basic things that you **need** to know how to do, if you're going to b
 
 _What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; the Library's [emerging technology collection](https://library.carleton.ca/research/collection/emerging-technology-collection)_
 
-**to do for today** Have the linked texts reference in [[Core Concepts]] read and annotated
+**to do for today** Have the linked texts referenced in [[Core Concepts]] read and annotated
 
 2. January 18 
 
 _Design thinking; affordances; Three technologies: projection mapping, augmented reality, pirateboxes_ 
+
+In particular, we are going to think of using these things in the first case around the Carleton Campus. I am particularly intrigued by the opportunities afforded by the architectural model of Ottawa's downtown held in the Ottawa resource room.
 
 3. January 25
 
