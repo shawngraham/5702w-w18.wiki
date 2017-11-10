@@ -1,65 +1,52 @@
-MEH, I DONNU, MAYBE NOT ALL OF THIS. OR RATHER, NOT LIKE THIS.
+Each session will be a mixture of you reporting on tutorials you've done, work you've completed, and me guiding your thinking about how we could uses these tools, skills, or perspectives towards a 'guerilla digital public history', whatever that may be. 
 
-Each session will be a mixture of you reporting on tutorials you've done and me guiding your thinking about how we could uses these tools, skills, or perspectives towards a 'guerilla digital public history', whatever that may be. The schedule below indicates roughly what tools/skills/perspectives we'll be dealing with on a given day. (ie, if we're talking about webmapping, then we're thinking about contested spaces).
-
-## Module 1 Basic Digital History Skills. No tears, no excuses
-
-These are basic things that you **need** to know how to do, if you're going to be an effective historian in 2017. Them's fighting words, I know. Tough.
+These are basic things that you **need** to know how to do, if you're going to be an effective historian in 2017. Them's fighting words, I know. Tough. [[Selected Programming Historian Tutorials]]
 
 1. January 11
 
-    - Introduction to Markdown 
-    - Sustainable Authorship in Plain Text using Pandoc and Markdown
-    - Setting up your digital HQ with Jekyll Now
+_What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas_
 
 2. January 18 
 
-    - Automated Downloading with Wget
-    - [Applied Archival Downloading with Wget](https://programminghistorian.org/lessons/applied-archival-downloading-with-wget)
-    - Datamining the Internet Archive
+_Design thinking; affordances; Three technologies: projection mapping, augmented reality, pirateboxes_ 
 
 3. January 25
 
-    - [Understanding Regular Expressions](http://programminghistorian.org/lessons/understanding-regular-expressions)
-    - [Cleaning Data with OpenRefine](http://programminghistorian.org/lessons/cleaning-data-with-openrefine)
+_poetic terrorism and art as sabotage; case studies; brainstorming_
 
 4. Feb 1
 
-    - [Web Mapping with Python and Leaflet](https://programminghistorian.org/lessons/mapping-with-python-leaflet)
-    - [Intro to Google Maps and Google Earth](http://programminghistorian.org/lessons/googlemaps-googleearth)
+_Oral Report 1: cracks in the system. How has your chosen tech been used in Ottawa? How could it be used? What are its affordances and edges? Where and why do these resonate with the history you wish to tell/explore? What is it that you don't know but need to find out?_
 
 5. February 8
-    - [Up and Running with Omeka.net](https://programminghistorian.org/lessons/up-and-running-with-omeka)
-    - LibraryBox; PirateBox
 
----
-
-## Module 2: Digital Materiality
+_making and the digital humanities; generonimos_
 
 6. February 15
-    - Workshop on physical digital media and how to recover data
+
+_Oral report: storyboards or paper prototypes of what you *think* you're going to build_
 
 7. March 1
-    - Glitching Images
-    - [Fixing Sound with Audacity](https://programminghistorian.org/lessons/editing-audio-with-audacity)
 
----
-
-## Module 3: Places and Spaces
+_studio time_
 
 8. March 8
-    - 3d Photogrammetry
-    - Augmented Reality
+
+_studio time_
 
 9. March 15
-    - Projection Mapping
+
+_Work in progress: show us your paradata!_
 
 10. March 22
-    - Jam
+
+_studio time_
 
 11. March 29
-    - Jam
+
+_Project Reveals_
 
 12. April 5
-    - Your Projects
+
+_Oral reports: Users respond_
 
