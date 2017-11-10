@@ -1,4 +1,4 @@
-MEH, I DONNU, MAYBE NOT ALL OF THIS.
+MEH, I DONNU, MAYBE NOT ALL OF THIS. OR RATHER, NOT LIKE THIS.
 
 Each session will be a mixture of you reporting on tutorials you've done and me guiding your thinking about how we could uses these tools, skills, or perspectives towards a 'guerilla digital public history', whatever that may be. The schedule below indicates roughly what tools/skills/perspectives we'll be dealing with on a given day. (ie, if we're talking about webmapping, then we're thinking about contested spaces).
 
