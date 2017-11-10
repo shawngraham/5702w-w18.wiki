@@ -1,4 +1,5 @@
-stuff to build with
+- stuff to build with
+- part of the guerilla ethos is to take existing tools and repurpose them in ways that might subvert their original point, in service of a larger goal. Yes, you can learn to do all of this from scratch, but we only have 12 weeks and let's face it, you are far more likely to have to use someone else's platform in the future than have the opportunity to build your own. So let's screw with expectations, shall we?
 
 + projection mapping: 
 
@@ -8,3 +9,7 @@ requires gstreamer; grab the packages here: [https://gstreamer.freedesktop.org/d
 [HeavyM](https://heavym.net/en/heavym-software/presentation) - looks to be more polished than mapmap, more capabilities. free version limited, but even the pro version not that expensive.
 
 [syphon](http://www.syphon.v002.info/)
+
+[ARIS](https://fielddaylab.wisc.edu/courses/aris) - make location based games for IOS, polished editor & app.
+
+[AURASMA](https://www.aurasma.com/) AR stuff. 
