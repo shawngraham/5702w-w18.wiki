@@ -1,0 +1,53 @@
+- 4 Oral Reports - 25%
+- 10 Devlogs - 25%
+- Project - 50%
+     - Paradata: 20%
+     - the Thing itself: 30%
+
+## Oral Reports
+
+These can be as formal or informal as you like. You have between 7 and 10 minutes. 
+
+> Oral Report 1: cracks in the system. How has your chosen tech been used in Ottawa? How could it be used? What are its affordances and edges? Where and why do these resonate with the history you wish to tell/explore? What is it that you don't know but need to find out?
+
+Conceptually, this sets the scene for your act of guerilla digital public history
+
+> Oral Report 2: storyboards or paper prototypes of what you think you're going to build
+
+Go wild. Think big. Impress us. Ground what you're going to do in the literature. Take care to illustrate/discuss the theoretical implications for what you're proposing to do.
+
+> Oral Report 3: Work in progress- show us your paradata!
+
+Paradata are the data that describe the scholarly apparatus behind your creative choices. See [the London Charter](http://www.londoncharter.org/glossary.html) and [HeritageJam](http://www.heritagejam.org/)
+
+> Oral report 4: The Users Response
+
+Your response to _someone else's_ project. A critical constructive response in the manner of [Epoiesen](http://epoiesen.library.carleton.ca)
+
+## Devlogs
+
+Ten entries. These entries are your own personal notes on what you're doing, what you're reading, what you're drawing on, and why. In an ideal world, these would let someone else reproduce your project (recreate it from scratch and arrive at the same thing) and replicate it (follow your method on a different body of evidence). These can be a mixture of bullet points and narrative, however you like. You need to also create a repo just for your project materials itself, and keep everything you build there.
+
+## Project
+
+A project that builds a work of guerilla DH. The rationale behind grading such unconventional work is that of the ['unessay'](http://people.uleth.ca/~daniel.odonnell/Teaching/the-unessay):
+
+     An unessay is compelling when it shows some combination of the following:
+
+       it is as interesting as its topic and approach allows
+       it is as complete as its topic and approach allows (it doesn’t leave the audience thinking that important points are being skipped over or ignored)
+       it is truthful (any questions, evidence, conclusions, or arguments you raise are honestly and accurately presented)
+
+     In terms of presentation, an unessay is effective when it shows some combination of these attributes:
+
+       it is readable/watchable/listenable (i.e. the production values are appropriately high and the audience is not distracted by avoidable lapses in presentation)
+       it is appropriate (i.e. it uses a format and medium that suits its topic and approach)
+       it is attractive (i.e. it is presented in a way that leads the audience to trust the author and his or her arguments, examples, and conclusions).
+
+### Paradata
+
+The paradata that you submit for your project can obviously be a worked up and up-to-date version of what was created for the oral report 3. **Bonus marks** available for projects that build their paradata as a public facing website to show off the project.
+
+## Privacy
+
+No student is compelled to use their real name in any public-facing work; this also includes Github user accounts or Hypothes.is accounts.
