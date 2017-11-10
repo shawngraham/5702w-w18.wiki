@@ -30,7 +30,7 @@ Ten entries. These entries are your own personal notes on what you're doing, wha
 
 ## Project
 
-A project that builds a work of guerilla DH. The rationale behind grading such unconventional work is that of the ['unessay'](http://people.uleth.ca/~daniel.odonnell/Teaching/the-unessay):
+A project that builds a work of guerilla DH. Because of their power to break boundaries of control, these projects should be built on (or in a combination of) projection mapping, AR, location based storytelling. That is, they are not confined to the screen. The rationale behind grading such unconventional work is that of the ['unessay'](http://people.uleth.ca/~daniel.odonnell/Teaching/the-unessay):
 
      An unessay is compelling when it shows some combination of the following:
 
