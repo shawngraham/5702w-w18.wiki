@@ -10,7 +10,7 @@ requires gstreamer; grab the packages here: [https://gstreamer.freedesktop.org/d
 
 [syphon](http://www.syphon.v002.info/)
 
-[ARIS](https://fielddaylab.wisc.edu/courses/aris) - make location based games for IOS, polished editor & app.
+[ARIS](https://fielddaylab.wisc.edu/courses/aris) - make location based games for IOS, polished editor & app. Can also be used for / integrated with [AR](https://fielddaylab.wisc.edu/courses/aris-ar)
 
 [AURASMA](https://www.aurasma.com/) AR stuff. 
 
