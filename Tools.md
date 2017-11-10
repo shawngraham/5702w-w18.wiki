@@ -13,3 +13,5 @@ requires gstreamer; grab the packages here: [https://gstreamer.freedesktop.org/d
 [ARIS](https://fielddaylab.wisc.edu/courses/aris) - make location based games for IOS, polished editor & app.
 
 [AURASMA](https://www.aurasma.com/) AR stuff. 
+
+[Some of my own tutorials for building more or less from scratch](https://github.com/shawngraham/ar-archaeology/tree/master/workshop%20materials). Likely out of date, although the geolocated [Twine](http://twinery.org) might still be current - it's [right here](https://github.com/shawngraham/ar-archaeology/blob/master/workshop%20materials/Hacking%20Twine%20to%20make%20a%20location-based%20game.md)
