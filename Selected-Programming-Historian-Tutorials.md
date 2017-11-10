@@ -18,9 +18,9 @@ This time, I don't want to focus on building your basic digital literacy as the 
 - [Intro to Mobile Augmented Reality](https://programminghistorian.org/lessons/intro-to-augmented-reality-with-unity)
 
 ## Strongly recommended for your own personal research skills:
-- Automated Downloading with Wget
+- [Automated Downloading with Wget](https://programminghistorian.org/lessons/automated-downloading-with-wget)
 - [Applied Archival Downloading with Wget](https://programminghistorian.org/lessons/applied-archival-downloading-with-wget)
-- Datamining the Internet Archive
+- [Datamining the Internet Archive](https://programminghistorian.org/lessons/data-mining-the-internet-archive)
 - [Understanding Regular Expressions](http://programminghistorian.org/lessons/understanding-regular-expressions)
 - [Cleaning Data with OpenRefine](http://programminghistorian.org/lessons/cleaning-data-with-openrefine)
 
