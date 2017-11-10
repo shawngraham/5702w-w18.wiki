@@ -24,7 +24,7 @@ _making and the digital humanities; generonimos_
 
 6. February 15
 
-_Oral report: storyboards or paper prototypes of what you *think* you're going to build_
+_Oral Report 2: storyboards or paper prototypes of what you *think* you're going to build_
 
 7. March 1
 
@@ -36,7 +36,7 @@ _studio time_
 
 9. March 15
 
-_Work in progress: show us your paradata!_
+_Oral Report 3: Work in progress- show us your paradata!_
 
 10. March 22
 
@@ -48,5 +48,5 @@ _Project Reveals_
 
 12. April 5
 
-_Oral reports: Users respond_
+_Oral report 4: The Users Response_
 
