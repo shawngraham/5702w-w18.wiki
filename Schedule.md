@@ -4,7 +4,7 @@ These are basic things that you **need** to know how to do, if you're going to b
 
 1. January 11
 
-_What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas_
+_What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; the Library's [emerging technology collection](https://library.carleton.ca/research/collection/emerging-technology-collection)_
 
 2. January 18 
 
