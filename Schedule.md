@@ -6,6 +6,8 @@ These are basic things that you **need** to know how to do, if you're going to b
 
 _What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; the Library's [emerging technology collection](https://library.carleton.ca/research/collection/emerging-technology-collection)_
 
+**to do for today** Have the linked texts reference in [[Core Concepts]] read and annotated
+
 2. January 18 
 
 _Design thinking; affordances; Three technologies: projection mapping, augmented reality, pirateboxes_ 
@@ -13,6 +15,8 @@ _Design thinking; affordances; Three technologies: projection mapping, augmented
 3. January 25
 
 _poetic terrorism and art as sabotage; case studies; brainstorming_
+
+**to have done for today** the required [[Selected Programming Historian Tutorials]] tutorials completed and your github devlog built; it should have one entry in it already reacting to what you have already done/learned. One devlog per week is now required for a total of 10 entries. See [[Assessment]]
 
 4. Feb 1
 
