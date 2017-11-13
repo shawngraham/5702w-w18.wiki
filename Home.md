@@ -8,7 +8,7 @@ This course is an exploratory studio for guerilla digital public history. It inv
 
 [[Core Concepts]]
 
-[[Readings]]
+[[Helpful Things]]
 
 [[Schedule]]
 
