@@ -10,4 +10,4 @@ It feels odd to try to define 'core concepts'. But these are things that I belie
 - that because it is political, it involves an element of danger (for whom is undefined)
 - and so the weapons of geurilla digital history might be [truth and beauty bombs](https://epoiesen.library.carleton.ca/2017/05/04/truth-and-beauty-bombs/) 
 
-I would suggest that you annotate everything you read for this course with [hypothesis](http://web.hypothes.is). Here is [how to get started](https://web.hypothes.is/quick-start-guide-for-students/) and here are [some tips for using it](https://web.hypothes.is/annotation-tips-for-students/).
+I would suggest that you annotate everything - **everything**, including tutorials and manuals - you read for this course with [hypothesis](http://web.hypothes.is). Here is [how to get started](https://web.hypothes.is/quick-start-guide-for-students/) and here are [some tips for using it](https://web.hypothes.is/annotation-tips-for-students/).
