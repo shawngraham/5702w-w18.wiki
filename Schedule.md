@@ -1,6 +1,6 @@
 Each session will be a mixture of you reporting on tutorials you've done, things you've read, work you've completed, and me guiding your thinking about how we could uses these tools, skills, or perspectives towards a 'guerilla digital public history', whatever that may be. 
 
-These are basic things that you **need** to know how to do, if you're going to be an effective historian in 2017. Them's fighting words, I know. Tough. [[Selected Programming Historian Tutorials]]
+These are basic things that you **need** to know how to do, if you're going to be an effective historian in 2017. Them's fighting words, I know. Tough.  **BEGIN WITH THE REQUIRED [[Selected Programming Historian Tutorials]]**
 
 1. January 11
 
