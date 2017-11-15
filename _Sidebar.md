@@ -2,6 +2,6 @@
 * [[Home]]
 * [[Core Concepts]]
 * [[Schedule]]
-  * [[Helpful Things]]
-* [[Tools]]
+* [[Helpful Things]]
+   * [[Tools]]
 * [[Assessment]]
