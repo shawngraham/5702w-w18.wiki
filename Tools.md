@@ -30,3 +30,9 @@ requires gstreamer; grab the packages here: [https://gstreamer.freedesktop.org/d
 [PirateBox](https://piratebox.cc/)
 
 [LibraryBox](http://librarybox.us/)
+
+## photogrammetry
+
+[SCANN3D, Android App](http://scann3d.smartmobilevision.com/)
+
+[VSFM](https://github.com/shawngraham/ar-archaeology/blob/master/workshop%20materials/3d%20model%20building%20with%20VSFM%20on%20the%20command%20line.md)
