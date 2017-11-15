@@ -48,7 +48,7 @@ A project that builds a work of guerilla DH. Because of their power to break bou
 
 The paradata that you submit for your project can obviously be a worked up and up-to-date version of what was created for the oral report 3. **Bonus marks** available for projects that build their paradata as a public facing website to show off the project.
 
-**Going Big is better than Playing Safe** If things break, or fall apart, or it all goes pear-shaped at the last hurdle... tell us about it. Put it all into the paradata - not as a self-excusing 'oops' but rather as a critical post-mortem: what have you learned, and how will the next time be better? In what ways did this failure illuminate something important about your work? About PH in general? Indeed these are things that even a wild success should think about too.
+**Going Big is better than Playing Safe** If things break, or fall apart, or it all goes pear-shaped at the last hurdle... tell us about it. Put it all into the paradata - not as a self-excusing 'oops' but rather as a critical post-mortem: what have you learned, and how will the next time be better? In what ways did this failure illuminate something important about your work? About PH in general? Indeed these are things that even a wild success should think about too. I invite you to think carefully about what ['fail'](https://digitalpedagogy.mla.hcommons.org/keywords/failure/) means, in digital history.
 
 ## Privacy
 
