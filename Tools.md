@@ -1,14 +1,19 @@
-- stuff to build with
-- part of the guerilla ethos is to take existing tools and repurpose them in ways that might subvert their original point, in service of a larger goal. Yes, you can learn to do all of this from scratch, but we only have 12 weeks and let's face it, you are far more likely to have to use someone else's platform in the future than have the opportunity to build your own. So let's screw with expectations, shall we?
+Part of the guerilla ethos is to take existing tools and repurpose them in ways that might subvert their original point, in service of a larger goal. Yes, you can learn to do all of this from scratch, but we only have 12 weeks and let's face it, you are far more likely to have to use someone else's platform in the future than have the opportunity to build your own. So let's screw with expectations, shall we?
 
-+ projection mapping: 
+## projection mapping: 
 
 [mapmap](https://github.com/mapmapteam/mapmapteam.github.io)  
 requires gstreamer; grab the packages here: [https://gstreamer.freedesktop.org/download/]   for instance, mac users will want the most recent package dmg which is here [https://gstreamer.freedesktop.org/data/pkg/osx/1.12.3/] . Double click on the dmg, and then install all of the individuals files inside. Otherwise mapmap won't work.
 
 [HeavyM](https://heavym.net/en/heavym-software/presentation) - looks to be more polished than mapmap, more capabilities. free version limited, but even the pro version not that expensive.
 
+[Optoma Projection Mapper mobile app](http://projection-mapping.org/tools/optoma-projection-mapper/)
+
+[VisualProjectorTool 7 - VPT7](https://hcgilje.wordpress.com/vpt/)
+
 [syphon](http://www.syphon.v002.info/)
+
+## alternate/augmented reality games 
 
 [ARIS](https://fielddaylab.wisc.edu/courses/aris) - make location based games for IOS, polished editor & app. Can also be used for / integrated with [AR](https://fielddaylab.wisc.edu/courses/aris-ar)
 
@@ -16,4 +21,12 @@ requires gstreamer; grab the packages here: [https://gstreamer.freedesktop.org/d
 
 [Some of my own tutorials for building more or less from scratch](https://github.com/shawngraham/ar-archaeology/tree/master/workshop%20materials). Likely out of date, although the geolocated [Twine](http://twinery.org) might still be current - it's [right here](https://github.com/shawngraham/ar-archaeology/blob/master/workshop%20materials/Hacking%20Twine%20to%20make%20a%20location-based%20game.md)
 
-[VisualProjectorTool 7 - VPT7](https://hcgilje.wordpress.com/vpt/)
+[KORA](http://kora.matrix.msu.edu/promo_index.php) as backbone for [MBIRA](http://mbira.matrix.msu.edu/)
+
+[Unity3d](https://unity3d.com) (See the [[Helpful Things]] page for tutorials on using this for AR etc)
+
+## pirateboxes
+
+[PirateBox](https://piratebox.cc/)
+
+[LibraryBox](http://librarybox.us/)
