@@ -28,6 +28,13 @@ also nb that I'm following no particular kind of citation style or order denotin
 
 [Built on Bones](http://www.heritagejam.org/new-blog/2017/10/27/built-on-bones-katherine-cook)
 
+## Inspirations
+
+[Light Capsules](http://craigwinslow.com/work/lightcapsules/)
+
+[The Women's Advocacy Network Photovoice Project](http://wan.photovoice.oucreate.com/) & [this](http://womenofneokcphotovoice.oucreate.com/)
+
+
 ## Tutorials
 
 ## Videos
