@@ -3,7 +3,8 @@ One can achieve quite sophisticated uses of computation for historical research 
 This time, I don't want to focus on building your basic digital literacy as the central aim of this course. Instead, I expect you to work through certain lessons in order to get your digital skills up to a modicum level.
 
 ## Required:
-- Obtain a [Github](http://github.com) account to host your devlogs and any digital items you create. Then do these two tutorials:
+- Obtain a [Github](http://github.com) account to host your devlogs and any digital items you create. Then do these tutorials:
+     - [Command Line](https://programminghistorian.org/lessons/intro-to-bash)
      - [Introduction to Markdown](https://programminghistorian.org/lessons/getting-started-with-markdown) 
      - [Sustainable Authorship in Plain Text using Pandoc and Markdown](https://programminghistorian.org/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown)
      - [Introduction to Version Control](https://programminghistorian.org/lessons/getting-started-with-github-desktop)
