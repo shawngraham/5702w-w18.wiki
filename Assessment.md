@@ -4,6 +4,8 @@
      - Paradata: 20%
      - the Thing itself: 30%
 
+Collaboration is Ok: if you wish to collaborate (3 people max), you will need to work out a formal agreement on who is doing what, how your work will proceed, and a process for conflict resolution. This **must** be discussed and OK'd by Dr. Graham. A corresponding greater amount of work is expected from collaborative groups.
+
 ## Oral Reports
 
 These can be as formal or informal as you like. You have between 7 and 10 minutes. 
