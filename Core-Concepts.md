@@ -5,7 +5,7 @@ It feels odd to try to define 'core concepts'. But these are things that I belie
 - the point of making is about [discovery, not justification](http://www.trevorowens.org/2012/11/discovery-and-justification-are-different-notes-on-sciencing-the-humanities/)
 - through making we come [to understand the issue deeply, differently, divergently](http://src-online.ca/index.php/src/article/viewFile/209/429)
 - that making might let us find again [the web we lost](http://anildash.com/2012/12/the-web-we-lost.html), [the web we have to save](https://medium.com/matter/the-web-we-have-to-save-2eb1fe15a426).
-- that the digital world overlays and intertwines the physical world and so we can't leave it to the tech folks alone, so we must engage
+- that the digital world overlays and intertwines the physical world and so we can't leave it to the tech folks alone: we must engage!
 - that because this engagement can involve using digital tools, platforms, and data against the ways that the hegemons desire, it is political
 - that because it is political, it involves an element of danger (for whom is undefined)
 - and so the weapons of geurilla digital history might be [truth and beauty bombs](https://epoiesen.library.carleton.ca/2017/05/04/truth-and-beauty-bombs/) 
