@@ -12,7 +12,7 @@ _What digital history is and could be; counternarratives and hidden stories; Ott
 
 _Design thinking; affordances; Three technologies: projection mapping, augmented reality, pirateboxes_ 
 
-In particular, we are going to think of using these things in the first case around the Carleton Campus. I am particularly intrigued by the opportunities afforded by the architectural model of Ottawa's downtown held in the Ottawa resource room.
+In particular, we are going to think of using these things in the first case around the Carleton Campus. I am particularly intrigued by the opportunities afforded by the architectural model of Ottawa's downtown held in the Ottawa resource room. **Things to Read** Do check through the materials on the [[Helpful Things]] page; in particular, see Nowviskie's [Resistance in the Materials](http://nowviskie.org/2013/resistance-in-the-materials/) and [5 Spectra](http://nowviskie.org/2017/5-spectra/#more-3024). Also: [Zarzycki, Augmented Cities, Revealed Narratives](https://dl.acm.org/citation.cfm?doid=2992135.2992137)
 
 3. January 25
 
