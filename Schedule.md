@@ -18,6 +18,8 @@ In particular, we are going to think of using these things in the first case aro
 
 _poetic terrorism and art as sabotage; case studies; brainstorming_
 
+**Things to read** [chapters 2 & 6 (short) on Poetic Terrorism, Art sabotage](https://ia800208.us.archive.org/14/items/al_Hakim_Bey_T.A.Z._The_Temporary_Autonomous_Zone_Ontological_Anarchy_Poetic_Terror/Hakim_Bey__T.A.Z.__The_Temporary_Autonomous_Zone__Ontological_Anarchy__Poetic_Terrorism_a4.pdf), [Photovoice](http://wan.photovoice.oucreate.com/)
+
 **to have done for today** the required [[Selected Programming Historian Tutorials]] tutorials completed and your github devlog built; it should have one entry in it already reacting to what you have already done/learned. One devlog per week is now required for a total of 10 entries. See [[Assessment]]
 
 4. Feb 1
