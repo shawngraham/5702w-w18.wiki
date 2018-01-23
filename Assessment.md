@@ -30,6 +30,8 @@ Your response to _someone else's_ project. A critical constructive response in t
 
 Ten entries. These entries are your own personal notes on what you're doing, what you're reading, what you're drawing on, and why. In an ideal world, these would let someone else reproduce your project (recreate it from scratch and arrive at the same thing) and replicate it (follow your method on a different body of evidence). These can be a mixture of bullet points and narrative, however you like. You need to also create a repo just for your project materials itself, and keep everything you build there.
 
+For guidance on how to use your Github account to write your devlog entries, [see this help file](https://github.com/shawngraham/dhcu-notebook-example/blob/master/devlog/making-devlog.md).
+
 ## Project
 
 A project that builds a work of guerilla DH. Because of their power to break boundaries of control, these projects should be built on (or in a combination of) projection mapping, AR, location based storytelling. That is, they are not confined to the screen. The rationale behind grading such unconventional work is that of the ['unessay'](http://people.uleth.ca/~daniel.odonnell/Teaching/the-unessay):
