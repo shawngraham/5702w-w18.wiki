@@ -1,0 +1,1 @@
+[Setting up a Digital Community Radio Station in an Informal Refugee Camp in Calais France](http://dhcommons.org/journal/2016/creating-digital-community-radio-station-informal-refugee-camp-calais-france)
