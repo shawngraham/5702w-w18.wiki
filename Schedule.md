@@ -2,6 +2,8 @@ Each session will be a mixture of you reporting on tutorials you've done, things
 
 These are basic things that you **need** to know how to do, if you're going to be an effective historian in 2017. Them's fighting words, I know. Tough.  **BEGIN WITH THE REQUIRED [[Selected Programming Historian Tutorials]]**
 
+Also here is some [[Neat stuff as I find it]]
+
 1. January 11 [supporting slides](https://shawngraham.github.io/presentations/5702-jan11.html#/)
 
 _What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; the Library's [emerging technology collection](https://library.carleton.ca/research/collection/emerging-technology-collection)_
