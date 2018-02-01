@@ -1,4 +1,4 @@
-[jenhalsall.github.io](http://jenhalsall.github.io)
+[jenhalsall.github.io/devlog](http://jenhalsall.github.io/devlog)
 
 [danybelanger.github.io](http://danybelanger.github.io)
 
