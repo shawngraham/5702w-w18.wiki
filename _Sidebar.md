@@ -3,6 +3,7 @@
 * [[Core Concepts]]
 * [[Schedule]]
 * [[Assessment]]
+* [[Devlogs & repos]]
 ---
 * [[Helpful Things]]
    * [[Tools]]
