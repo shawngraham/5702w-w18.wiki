@@ -8,7 +8,7 @@
 
 [github.com/nathpicard](http://github.com/nathpicard)
 
-[github.com/katherinemorrow](http://github.com/katherinemorrow)
+[github.com/katherinemorrow/Devlog/wiki](http://github.com/katherinemorrow/Devlog/wiki)
 
 [github.com/ayana-morgenstern/HIST5702](github.com/ayana-morgenstern/HIST5702)
 
