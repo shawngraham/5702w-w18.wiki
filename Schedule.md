@@ -34,11 +34,11 @@ _making and the digital humanities; generonimos_
 
 6. February 15
 
-_Oral Report 2: storyboards or paper prototypes of what you *think* you're going to build_
+_studio time_
 
 7. March 1
 
-_studio time_
+_Oral Report 2: storyboards or paper prototypes of what you *think* you're going to build_
 
 8. March 8
 
