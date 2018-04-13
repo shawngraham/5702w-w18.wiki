@@ -1,6 +1,6 @@
 [JenHalsall.github.io/Devlog](http://JenHalsall.github.io/Devlog)
 
-[danybelanger.github.io](http://danybelanger.github.io)
+[danygbelanger.github.io](http://danygbelanger.github.io)
 
 [unspokenottawa.github.io](http://unspokenottawa.github.io)
 
