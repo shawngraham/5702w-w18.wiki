@@ -10,7 +10,7 @@
 
 [github.com/katherinemorrow/Devlog/wiki](http://github.com/katherinemorrow/Devlog/wiki)
 
-[github.com/ayana-morgenstern/HIST5702](github.com/ayana-morgenstern/HIST5702)
+[github.com/ayana-morgenstern/HIST5702](http://github.com/ayana-morgenstern/HIST5702)
 
 [cassmarsi.github.io](http://cassmarsi.github.io)
 
